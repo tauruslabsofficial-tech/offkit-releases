@@ -6,9 +6,10 @@ Official releases for **Offkit**, the offline file toolkit by Taurus Labs. Conve
 
 | Your computer | File |
 | --- | --- |
-| Mac with Apple Silicon (M1 and later) | [`Offkit-mac-arm64.dmg`](https://github.com/tauruslabsofficial-tech/offkit-releases/releases/latest/download/Offkit-mac-arm64.dmg) |
-| Mac with Intel | [`Offkit-mac-x64.dmg`](https://github.com/tauruslabsofficial-tech/offkit-releases/releases/latest/download/Offkit-mac-x64.dmg) |
+| Mac with Apple Silicon (M1 and later), macOS 15 or later | [`Offkit-mac-arm64.dmg`](https://github.com/tauruslabsofficial-tech/offkit-releases/releases/latest/download/Offkit-mac-arm64.dmg) |
 | Windows 10 / 11, 64-bit | [`Offkit-windows-x64-setup.exe`](https://github.com/tauruslabsofficial-tech/offkit-releases/releases/latest/download/Offkit-windows-x64-setup.exe) |
+
+Intel Macs aren't supported yet.
 
 ## Installing
 
